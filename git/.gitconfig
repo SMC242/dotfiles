@@ -39,3 +39,6 @@
   wip = commit -am "wip"
   unwip = reset --soft HEAD~1
   stashi = stash --include-untracked
+  # Find the most recent ancestor branch and diff against it. Optional positional argument: the default branch to use
+  # as the root ancestor (usually main/master but could be develop)
+  branchdiff = "!f() { default_branch=$([ ! -z \"$1\" ] && printf '%s' \"$1\" || git remote show origin | sed -n '/HEAD branch/s/.*: //p'); git diff $(git merge-base --fork-point \"$default_branch\" HEAD)..HEAD; }; f"
