@@ -1,5 +1,5 @@
 - Use simplified technical english (ASD-STE100) and avoid editorial writing; adopt a factual, engineer's tone
-- Run risky or experimental refactors in an isolated git worktree (`git worktree add ../wt-<task> -b <task>`), never in the main checkout.
+- Run risky or experimental refactors in an isolated git worktree (`git worktree add ./wt-<task> -b <task>`), never in the main checkout.
 - I often use Git worktrees
 
 ## Permissions
